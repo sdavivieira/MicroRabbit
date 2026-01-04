@@ -1,0 +1,39 @@
+<Solution>
+  <Folder Name="/Domain/">
+    <Project Path="MicroRabbit.Domain.Core/MicroRabbit.Domain.Core.csproj" />
+  </Folder>
+  <Folder Name="/Infra.Bus/">
+    <Project Path="MicroRabbit.Infra.Bus/MicroRabbit.Infra.Bus.csproj" Id="37337760-d15a-4830-a8b9-2f8ab3171c37" />
+  </Folder>
+  <Folder Name="/Infra.IoC/">
+    <Project Path="MicroRabbit.IoC.Core/MicroRabbit.IoC.Core.csproj" Id="2bf5a0c2-88ef-42de-a6ae-6f8fb3ff6875" />
+  </Folder>
+  <Folder Name="/Microservices/" />
+  <Folder Name="/Microservices/Banking/" />
+  <Folder Name="/Microservices/Banking/Api/">
+    <Project Path="MIcroRabbit.Banking.Api/MicroRabbit.Banking.Api.csproj" Id="245b8c19-6a73-4ebc-85f2-b5de855620c9" />
+  </Folder>
+  <Folder Name="/Microservices/Banking/Application/">
+    <Project Path="MicroRabbit.Banking.Application/MicroRabbit.Banking.Application.csproj" Id="a56b47a6-4d7e-4291-8add-24d64d2d1ea7" />
+  </Folder>
+  <Folder Name="/Microservices/Banking/Data/">
+    <Project Path="MicroRabbit.Banking.Data/MicroRabbit.Banking.Data.csproj" Id="3a9b8c0e-080c-4cb5-9915-2995be378865" />
+  </Folder>
+  <Folder Name="/Microservices/Banking/Domain/">
+    <Project Path="MicroRabbit.Banking.Domain/MicroRabbit.Banking.Domain.csproj" Id="6ea29c6f-a0c0-4c5d-85f3-895eb0ef162b" />
+  </Folder>
+  <Folder Name="/Microservices/Transfer/" />
+  <Folder Name="/Microservices/Transfer/Api/">
+    <Project Path="MicroRabbit.Transfer.Api/MicroRabbit.Transfer.Api.csproj" Id="1522d7f5-3f2f-403a-94a3-ce2008bc3ff5" />
+  </Folder>
+  <Folder Name="/Microservices/Transfer/Application/">
+    <Project Path="MicroRabbit.Tranfer.Application/MicroRabbit.Tranfer.Application.csproj" Id="4ef23e20-b43b-4de5-a2f6-3ab556e994fb" />
+  </Folder>
+  <Folder Name="/Microservices/Transfer/Data/">
+    <Project Path="MicroRabbit.Transfer.Data/MicroRabbit.Transfer.Data.csproj" Id="69913881-cb4c-4b76-ba5c-d3bf25a30f83" />
+  </Folder>
+  <Folder Name="/Microservices/Transfer/Domain/">
+    <Project Path="MicroRabbit.Transfer.Domain/MicroRabbit.Transfer.Domain.csproj" Id="00af9155-4eb6-486f-bd0c-41b8c3623839" />
+  </Folder>
+  <Folder Name="/Presentation/" />
+</Solution>
